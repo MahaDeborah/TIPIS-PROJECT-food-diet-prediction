@@ -24,12 +24,12 @@ Target variable:
 - `diet_current_coded` (categorical diet type)
 
 ## Project Structure
-food diet project/
+
+food-diet-prediction/
 ├── Analysis_and_training.ipynb # Data analysis and model training
 ├── app.py # Streamlit web application
 ├── food_coded.csv # Dataset
 ├── model.pkl # Trained ML model
 ├── defaults.json # Default input values for UI
 ├── requirements.txt # Python dependencies
-├── README.md
-
+└── README.md # Project documentation
